@@ -29,9 +29,9 @@ export const siteRoutes = [
       'Cloud Support Engineer supporting AWS customers worldwide, with a background in shipbuilding quality engineering and a life in music.',
   },
   {
-    path: '/tech',
-    title: 'Tech',
-    documentTitle: 'Tech projects | Jonathan Souza',
+    path: '/labs',
+    title: 'Labs',
+    documentTitle: 'Labs projects | Jonathan Souza',
     description:
       'Things Jonathan Souza has built, from AWS tooling and web apps to university coursework and data analysis.',
   },

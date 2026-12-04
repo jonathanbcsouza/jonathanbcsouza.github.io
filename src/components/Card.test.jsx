@@ -13,14 +13,14 @@ const renderCard = (project) =>
 describe('Card', () => {
   it('names a link card from its visible text, not an override', () => {
     renderCard({
-      title: 'Todo List',
+      title: 'Quizio',
       tech: 'TypeScript · React',
       src: '/x.webp',
       href: 'https://example.com/app',
     });
     const link = screen.getByRole('link');
     expect(link).not.toHaveAttribute('aria-label');
-    expect(link).toHaveAccessibleName(/Todo List/);
+    expect(link).toHaveAccessibleName(/Quizio/);
     expect(link).toHaveAccessibleName(/TypeScript · React/);
     expect(link).toHaveAccessibleName(/example\.com/);
     expect(link).toHaveAccessibleName(/opens in a new tab/);

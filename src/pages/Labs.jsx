@@ -10,7 +10,7 @@ const Grid = styled.ul`
   align-items: stretch;
 `;
 
-export const Tech = () => {
+export const Labs = () => {
   const { title, intro, projects } = techPage;
 
   return (

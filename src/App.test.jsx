@@ -24,7 +24,7 @@ describe('App shell', () => {
     const user = userEvent.setup();
     renderApp('/');
     expect(screen.getByRole('main')).not.toHaveFocus();
-    await user.click(screen.getByRole('link', { name: 'Tech' }));
+    await user.click(screen.getByRole('link', { name: 'Labs' }));
     expect(screen.getByRole('main')).toHaveFocus();
   });
 
@@ -49,12 +49,12 @@ describe('App shell', () => {
   });
 
   it('marks the current page in the nav, and only one', () => {
-    renderApp('/tech');
+    renderApp('/labs');
     const current = screen
       .getAllByRole('link')
       .filter((link) => link.getAttribute('aria-current') === 'page');
     expect(current).toHaveLength(1);
-    expect(current[0]).toHaveTextContent('Tech');
+    expect(current[0]).toHaveTextContent('Labs');
   });
 
   it('closes the mobile menu with Escape', async () => {
@@ -85,9 +85,9 @@ describe('unknown URLs', () => {
     expect(document.title).toMatch(/not found/i);
   });
 
-  it('still redirect the old /labs and /home links', () => {
-    const { router } = renderApp('/labs');
-    expect(router.state.location.pathname).toBe('/tech');
+  it('still redirect the old /tech and /home links', () => {
+    const { router } = renderApp('/tech');
+    expect(router.state.location.pathname).toBe('/labs');
     act(() => {
       router.navigate('/home');
     });

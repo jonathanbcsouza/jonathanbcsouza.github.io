@@ -10,7 +10,7 @@ export const Page = styled.div`
   color: var(--text-white);
 `;
 
-// Page heading plus lead paragraph, shared by Tech and Music.
+// Page heading plus lead paragraph, shared by Labs and Music.
 export const PageIntro = styled.header`
   margin-bottom: 28px;
 

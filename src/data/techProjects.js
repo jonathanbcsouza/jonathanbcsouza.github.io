@@ -6,10 +6,22 @@
 // fit: 'contain' is for portrait screenshots (phone apps, tall pages) that
 // would lose their subject to a 16:9 crop.
 export const techPage = {
-  title: 'Tech',
+  title: 'Labs',
   intro:
     'Things I have built, from AWS tooling and web apps to university coursework and data analysis.',
   projects: [
+    {
+      title: 'Jornal do Pobre',
+      tech: 'Next.js · TypeScript · Cloudflare Workers · D1 · R2',
+      src: '/images/projects/jornal-do-pobre.webp',
+      href: 'https://jornaldopobre.pages.dev/',
+    },
+    {
+      title: 'Quizio',
+      tech: 'React · TypeScript · AWS Amplify · Lambda · Cognito',
+      src: '/images/projects/quizio.webp',
+      href: 'https://super-quiz-three.vercel.app/',
+    },
     {
       title: 'Lambda Concurrency Monitoring',
       tech: 'AWS CDK · Python · CloudWatch',
@@ -27,18 +39,6 @@ export const techPage = {
       tech: 'Rock band website and conceptualization',
       src: '/images/projects/rejected-by-society.webp',
       href: 'https://rejectedbysociety.com/',
-    },
-    {
-      title: 'Todo List',
-      tech: 'TypeScript · React',
-      src: '/images/projects/todo-list.webp',
-      href: 'https://todo-list-app-eight-bice.vercel.app',
-    },
-    {
-      title: 'Caesar Cipher',
-      tech: 'JavaScript · React',
-      src: '/images/projects/caesar-cipher.webp',
-      href: 'https://main.d12bj0lezqamk9.amplifyapp.com',
     },
     {
       title: 'Eliminate Covid 19',
